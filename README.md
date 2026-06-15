@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**ForestForesuto/ForestForesuto** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Forest, still developing my skills in programming.
 
-Here are some ideas to get you started:
+I build things to learn. If it sounds fun and interesting, I'll probably build it.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My main programming language is Python. GDScript is on my list to learn eventually.
+
+Currently working on a Discord bot for [Karuta](https://top.gg/bot/646937666251915264)
+
+**Fun Facts:**
+- A vtuber fan (Mostly Hololive)
+- Gacha games are basically my only games
+- Drawing is something i want to pick up eventually
